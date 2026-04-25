@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Scrambled Eggs",
+    "ingredients": [
+      "3 large eggs",
+      "2 tbsp butter",
+      "2 tbsp milk",
+      "Salt and pepper to taste"
+    ],
+    "cooking_time": 10,
+    "difficulty": "easy"
+  },
+  {
+    "name": "Spaghetti Aglio e Olio",
+    "ingredients": [
+      "200g spaghetti",
+      "4 cloves garlic, thinly sliced",
+      "4 tbsp olive oil",
+      "1/4 tsp red pepper flakes",
+      "2 tbsp fresh parsley, chopped",
+      "Salt to taste"
+    ],
+    "cooking_time": 20,
+    "difficulty": "easy"
+  },
+  {
+    "name": "Chicken Stir-Fry",
+    "ingredients": [
+      "300g chicken breast, sliced",
+      "1 red bell pepper, chopped",
+      "1 cup broccoli florets",
+      "2 cloves garlic, minced",
+      "3 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tsp cornstarch",
+      "2 tbsp vegetable oil"
+    ],
+    "cooking_time": 25,
+    "difficulty": "medium"
+  },
+  {
+    "name": "Tomato Soup",
+    "ingredients": [
+      "800g canned crushed tomatoes",
+      "1 medium onion, diced",
+      "3 cloves garlic, minced",
+      "2 cups vegetable broth",
+      "2 tbsp olive oil",
+      "1 tsp sugar",
+      "1/2 cup heavy cream",
+      "Salt, pepper, and basil to taste"
+    ],
+    "cooking_time": 35,
+    "difficulty": "easy"
+  },
+  {
+    "name": "Beef Tacos",
+    "ingredients": [
+      "400g ground beef",
+      "8 small corn tortillas",
+      "1 medium onion, diced",
+      "2 cloves garlic, minced",
+      "1 tsp cumin",
+      "1 tsp chili powder",
+      "1/2 tsp paprika",
+      "Salt and pepper to taste",
+      "Toppings: shredded cheese, salsa, sour cream, lettuce"
+    ],
+    "cooking_time": 30,
+    "difficulty": "medium"
+  }
+]

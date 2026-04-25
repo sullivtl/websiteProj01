@@ -1,0 +1,83 @@
+================================================================================
+RECIPE COLLECTION
+================================================================================
+
+RECIPE 1: Scrambled Eggs
+--------------------------------------------------------------------------------
+Ingredients:
+  - 3 large eggs
+  - 2 tbsp butter
+  - 2 tbsp milk
+  - Salt and pepper to taste
+
+Cooking Time: 10 minutes
+Difficulty: Easy
+
+================================================================================
+
+RECIPE 2: Spaghetti Aglio e Olio
+--------------------------------------------------------------------------------
+Ingredients:
+  - 200g spaghetti
+  - 4 cloves garlic, thinly sliced
+  - 4 tbsp olive oil
+  - 1/4 tsp red pepper flakes
+  - 2 tbsp fresh parsley, chopped
+  - Salt to taste
+
+Cooking Time: 20 minutes
+Difficulty: Easy
+
+================================================================================
+
+RECIPE 3: Chicken Stir-Fry
+--------------------------------------------------------------------------------
+Ingredients:
+  - 300g chicken breast, sliced
+  - 1 red bell pepper, chopped
+  - 1 cup broccoli florets
+  - 2 cloves garlic, minced
+  - 3 tbsp soy sauce
+  - 1 tbsp sesame oil
+  - 1 tsp cornstarch
+  - 2 tbsp vegetable oil
+
+Cooking Time: 25 minutes
+Difficulty: Medium
+
+================================================================================
+
+RECIPE 4: Tomato Soup
+--------------------------------------------------------------------------------
+Ingredients:
+  - 800g canned crushed tomatoes
+  - 1 medium onion, diced
+  - 3 cloves garlic, minced
+  - 2 cups vegetable broth
+  - 2 tbsp olive oil
+  - 1 tsp sugar
+  - 1/2 cup heavy cream
+  - Salt, pepper, and basil to taste
+
+Cooking Time: 35 minutes
+Difficulty: Easy
+
+================================================================================
+
+RECIPE 5: Beef Tacos
+--------------------------------------------------------------------------------
+Ingredients:
+  - 400g ground beef
+  - 8 small corn tortillas
+  - 1 medium onion, diced
+  - 2 cloves garlic, minced
+  - 1 tsp cumin
+  - 1 tsp chili powder
+  - 1/2 tsp paprika
+  - Salt and pepper to taste
+  - Toppings: shredded cheese, salsa, sour cream, lettuce
+
+Cooking Time: 30 minutes
+Difficulty: Medium
+
+================================================================================
